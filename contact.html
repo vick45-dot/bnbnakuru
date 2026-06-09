@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — NakuruNest</title>
+  <meta name="description" content="Get in touch with NakuruNest. We're here to help guests and hosts with any questions or support needs.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏡</text></svg>">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-mark">🏡</div>
+        NakuruNest
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="listings.html">Browse BnBs</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="advertise.html" class="nav-cta">List Your BnB</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-outline btn-sm">Sign In</a>
+        <a href="register.html" class="btn btn-primary btn-sm">Join Free</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="listings.html">Browse BnBs</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="advertise.html">List Your BnB</a></li>
+    </ul>
+    <div class="mobile-actions">
+      <a href="login.html" class="btn btn-outline btn-full">Sign In</a>
+      <a href="register.html" class="btn btn-primary btn-full">Join Free</a>
+    </div>
+  </div>
+
+  <div class="page-wrapper">
+
+    <!-- PAGE HERO -->
+    <div class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="breadcrumb-sep">›</span>
+          <span>Contact</span>
+        </div>
+        <h1>Get in Touch</h1>
+        <p>We'd love to hear from you. Whether you're a guest needing help or a host with questions, our team is ready to assist.</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="contact-layout">
+
+        <!-- CONTACT FORM -->
+        <div class="contact-form-card">
+          <h2>Send Us a Message</h2>
+          <p>Fill in the form below and we'll get back to you within a few hours during business days.</p>
+          <div id="formSuccess" class="alert alert-success" style="display:none;">✅ Message sent successfully! We'll be in touch soon.</div>
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">First Name <span class="req">*</span></label>
+                <input type="text" class="form-control" placeholder="John" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Last Name <span class="req">*</span></label>
+                <input type="text" class="form-control" placeholder="Doe" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email Address <span class="req">*</span></label>
+              <input type="email" class="form-control" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Phone Number</label>
+              <input type="tel" class="form-control" placeholder="+254 7XX XXX XXX">
+            </div>
+            <div class="form-group">
+              <label class="form-label">I am a…</label>
+              <select class="form-control">
+                <option>Guest (looking to book)</option>
+                <option>Host (property owner)</option>
+                <option>Potential host (interested in listing)</option>
+                <option>Media / Press</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Subject <span class="req">*</span></label>
+              <select class="form-control" required>
+                <option value="">Select a topic…</option>
+                <option>Booking enquiry</option>
+                <option>Listing my property</option>
+                <option>Commission & payments</option>
+                <option>Technical support</option>
+                <option>Report a problem</option>
+                <option>General enquiry</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Message <span class="req">*</span></label>
+              <textarea class="form-control" rows="6" placeholder="Tell us how we can help you…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full btn-lg">Send Message →</button>
+          </form>
+        </div>
+
+        <!-- CONTACT INFO -->
+        <div class="contact-info">
+          <h3>Other Ways to Reach Us</h3>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div>
+              <h4>Phone & WhatsApp</h4>
+              <a href="tel:+254700000000">+254 700 000 000</a>
+              <p>Mon – Sat, 8:00 AM – 6:00 PM EAT</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">✉</div>
+            <div>
+              <h4>Email Support</h4>
+              <a href="mailto:hello@nakarunest.co.ke">hello@nakarunest.co.ke</a>
+              <p>We reply within 4 business hours</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">🏢</div>
+            <div>
+              <h4>Office Address</h4>
+              <p>Kenyatta Avenue, 2nd Floor,<br>Nakuru Town, Nakuru County, Kenya</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">💬</div>
+            <div>
+              <h4>Social Media</h4>
+              <p>DM us on <a href="#">Facebook</a>, <a href="#">Instagram</a>, or <a href="#">Twitter</a>. We're active and responsive.</p>
+            </div>
+          </div>
+
+          <!-- FAQ -->
+          <div class="faq-list">
+            <h3>Frequently Asked Questions</h3>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                How do I book a BnB on NakuruNest?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">Browse listings, click on a property you like, choose your dates and duration (nightly, weekly, monthly or yearly), then click "Reserve Now." You'll receive a confirmation after the host accepts.</div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                Is it free to list my property?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">Yes! Listing your property on NakuruNest is completely free. We charge an 8% commission only on confirmed and completed bookings — nothing else.</div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                How and when do hosts get paid?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">After a guest checks in, your earnings (total booking minus our 8% commission) are released within 24 hours. You can receive payment via M-Pesa or direct bank transfer.</div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                Can I cancel a booking?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">Guests can cancel free of charge within 24 hours of booking. After that, the cancellation policy set by the host applies. Hosts can view their cancellation policy options in the listing settings.</div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                How are properties verified?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">Our local team reviews every submitted listing. We verify the host's identity, property ownership or authorisation, and ensure photos accurately represent the property before approving the listing.</div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                Do you cover areas outside Nakuru?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">Yes! We cover Naivasha, Bahati, Subukia, Lake Elementaita, and many more areas across the Rift Valley. We're growing fast — new locations are added regularly.</div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div><!-- /page-wrapper -->
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><div class="logo-mark">🏡</div> NakuruNest</a>
+          <p>Kenya's premier BnB discovery and booking platform.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>For Guests</h4>
+          <ul>
+            <li><a href="listings.html">Browse Listings</a></li>
+            <li><a href="register.html">Create Account</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>For Hosts</h4>
+          <ul>
+            <li><a href="advertise.html">List Your BnB</a></li>
+            <li><a href="about.html">Commission Info</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 NakuruNest. All rights reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="contact.html">Support</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      this.style.display = 'none';
+      document.getElementById('formSuccess').style.display = 'block';
+    });
+
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+        if (!isOpen) item.classList.add('open');
+      });
+    });
+  </script>
+</body>
+</html>
